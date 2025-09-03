@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/src/sql/community_resource_schema_postgis.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/create_tables_v3.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/insert_clothingstores.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/insert_foodbanks.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/insert_med_centers.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/insert_shelters.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/sql/sql_queries.sql" dialect="GenericSQL" />
+  </component>
+</project>
